@@ -158,6 +158,7 @@ flowchart LR
 | 主力钱包 | 保存长期持有的主要资金 | **守护** |
 
 通过 Passphrase 组合实现分层管理和风险隔离。实施前必须充分理解备份、恢复和操作风险：助记词一旦泄露，各钱包的安全就取决于 Passphrase 的强度。
+🎬 **视频演示：** [用 OneKey 硬件钱包实操“狡兔三窟”](https://www.youtube.com/watch?v=3RZN2tA1CwU)
 
 **自托管生命周期：** `Creation 安全生成` → `In Use 验证并签名` → `At Rest 备份与恢复演练`
 
