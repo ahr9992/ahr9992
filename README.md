@@ -1,10 +1,6 @@
-```{=html}
 <p align="right">
-```
-🇨🇳 简体中文 ｜ `<a href="README_EN.md">`{=html}🇺🇸 English`</a>`{=html}
-```{=html}
+  🇨🇳 简体中文 ｜ <a href="README_EN.md">🇺🇸 English</a>
 </p>
-```
 # 九神二号｜AHR9992
 
 ### 比特币自我托管教育 · DIY 硬件钱包 · 开源社区
