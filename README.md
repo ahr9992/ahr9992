@@ -98,51 +98,71 @@ flowchart LR
 📋 [我的 2-of-3 多签冷存储操作清单](https://github.com/ahr9992/Bitcoin-Multisig-Cold-Storage-Checklist)
 
 ---
-
 ## 🟠 我的比特币观点
 
 经常看到批评比特币的文章，以下是我的基本回应。欢迎讨论，也欢迎用事实反驳。
 
-<details>
-<summary><b>“比特币没有内在价值”</b></summary>
-<br>
+### 1️⃣ “比特币没有内在价值”
+
 货币的价值很大程度来自稀缺、可验证、可转移和共识。比特币总量上限 2100 万枚，任何人都能运行节点核对规则。
-</details>
 
-<details>
-<summary><b>“比特币是庞氏骗局”</b></summary>
-<br>
+👉 [𝕏 看我的推文][x-value] ｜ [📄 延伸阅读][more-value]
+
+### 2️⃣ “比特币是庞氏骗局”
+
 庞氏骗局依靠运营者承诺回报，并用新投资者的钱支付旧投资者。比特币没有发行公司，也不承诺收益。这不代表买入不会亏损。
-</details>
 
-<details>
-<summary><b>“波动太大，不能当钱”</b></summary>
-<br>
+👉 [𝕏 看我的推文][x-ponzi] ｜ [📄 延伸阅读][more-ponzi]
+
+### 3️⃣ “波动太大，不能当钱”
+
 波动是真实风险，短期要用的钱不应承担它。我把比特币看作仍在被市场定价的长期资产。
-</details>
 
-<details>
-<summary><b>“挖矿浪费能源”</b></summary>
-<br>
+👉 [𝕏 看我的推文][x-volatility] ｜ [📄 延伸阅读][more-volatility]
+
+### 4️⃣ “挖矿浪费能源”
+
 挖矿确实消耗大量电力，这些电力用于保护账本安全。值得讨论的是电从哪里来、能否利用弃电，以及这份安全性是否值得。
-</details>
 
-<details>
-<summary><b>“主要用于犯罪”</b></summary>
-<br>
+👉 [𝕏 看我的推文][x-energy] ｜ [📄 延伸阅读][more-energy]
+
+### 5️⃣ “主要用于犯罪”
+
 任何货币都可能被滥用。比特币账本公开可追踪，不能因为存在非法用途就否定合法使用。
-</details>
 
-<details>
-<summary><b>“量子计算会摧毁比特币”</b></summary>
-<br>
+👉 [𝕏 看我的推文][x-crime] ｜ [📄 延伸阅读][more-crime]
+
+### 6️⃣ “量子计算会摧毁比特币”
+
 这是需要认真对待的长期风险，尤其是公钥已经暴露的地址。应持续研究后量子方案并提前准备迁移，既不忽视，也不恐慌。
-</details>
+
+👉 [𝕏 看我的推文][x-quantum] ｜ [📄 延伸阅读][more-quantum]
+
+---
 
 📝 [更多观点文章](https://github.com/ahr9992/Bitcoin-Multisig-Cold-Storage-Checklist/tree/main/opinion) ｜ 💬 [在 X 上和我讨论](https://x.com/arh9992)
 
 <sub>个人观点，不构成投资建议。</sub>
 
+<!-- ========== 链接区：只改这里 ========== -->
+
+[x-value]: https://x.com/arh9992
+[more-value]: https://youtube.com/@ahr9992
+
+[x-ponzi]: https://x.com/arh9992
+[more-ponzi]: https://youtube.com/@ahr9992
+
+[x-volatility]: https://x.com/arh9992
+[more-volatility]: https://youtube.com/@ahr9992
+
+[x-energy]: https://x.com/arh9992
+[more-energy]: https://youtube.com/@ahr9992
+
+[x-crime]: https://x.com/arh9992
+[more-crime]: https://youtube.com/@ahr9992
+
+[x-quantum]: https://x.com/arh9992
+[more-quantum]: https://youtube.com/@ahr9992
 ---
 
 ## 🐇 原创方法论：狡兔三窟
