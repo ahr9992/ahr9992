@@ -54,7 +54,6 @@
 | OneKey | BTC-only 固件、设备验证与多签兼容性 |
 | BlueWallet Offline | 离线 iPhone 二维码冷签名 |
 
-<sub>以上是我研究、测试、制作教程或持续关注的项目，并非均由我开发或维护。</sub>
 
 ---
 
