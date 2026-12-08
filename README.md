@@ -51,7 +51,6 @@
 | [Specter DIY](https://github.com/cryptoadvance/specter-diy) | DIY 硬件签名与多签实践 |
 | Bowser Wallet | 基于 ESP32 的低成本签名器探索 |
 | Goldfish | 基于 RP2350 等开发板的签名器探索 |
-| OneKey | BTC-only 固件、设备验证与多签兼容性 |
 | BlueWallet Offline | 离线 iPhone 二维码冷签名 |
 
 
