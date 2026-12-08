@@ -10,9 +10,7 @@
 
 ### DON'T TRUST. VERIFY.
 
-[![YouTube](https://img.shields.io/badge/YouTube-九神二号-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/@ahr9992)
-[![X](https://img.shields.io/badge/X-@arh9992-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/arh9992)
-[![Bitcoin Only](https://img.shields.io/badge/Bitcoin-Only-F7931A?style=for-the-badge&logo=bitcoin&logoColor=white)](#-我的比特币观点)
+▶️ [**YouTube：九神二号**](https://youtube.com/@ahr9992) ｜ 𝕏 [**@arh9992**](https://x.com/arh9992) ｜ 🟠 [**Bitcoin Only**](#-我的比特币观点)
 
 [关于我](#-关于我) · [为什么 DIY](#-为什么研究-diy-硬件钱包) · [视频教程](#-视频教程) · [多重签名](#-多重签名的优势) · [我的观点](#-我的比特币观点) · [交流合作](#-交流合作)
 
