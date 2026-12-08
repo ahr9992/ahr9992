@@ -1,10 +1,6 @@
-```{=html}
 <p align="right">
-```
-`<a href="README.md">`{=html}🇨🇳 简体中文`</a>`{=html} ｜ 🇺🇸 English
-```{=html}
+  <a href="README.md">🇨🇳 简体中文</a> ｜ 🇺🇸 English
 </p>
-```
 # AHR9992 \| 九神二号
 
 ### Bitcoin Self-Custody Education · DIY Hardware Wallets · Open Source
