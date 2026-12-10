@@ -175,7 +175,7 @@ flowchart LR
 
 ---
 
-## 🐇 原创方法论：狡兔三窟
+## 🐇 原创方法论：狡兔三窟比特币冷存储策略
 
 **一套助记词，三个钱包，三种策略。**（作者：九神二号）
 
@@ -188,6 +188,8 @@ flowchart LR
 通过 Passphrase 组合实现分层管理和风险隔离。实施前必须充分理解备份、恢复和操作风险：助记词一旦泄露，各钱包的安全就取决于 Passphrase 的强度。
 
 🎬 **视频演示：** [用 OneKey 硬件钱包实操“狡兔三窟”](https://www.youtube.com/watch?v=3RZN2tA1CwU)
+
+<img src="https://raw.githubusercontent.com/ahr9992/Bitcoin-Multisig-Cold-Storage-Checklist/refs/heads/main/backup/%E4%B8%AD%E6%96%87%E7%89%88%402x.png" alt="狡兔三窟比特币冷存储策略">
 
 **自托管生命周期：** `Creation 安全生成` → `In Use 验证并签名` → `At Rest 备份与恢复演练`
 
