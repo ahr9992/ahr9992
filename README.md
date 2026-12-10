@@ -47,8 +47,8 @@
 | 项目 | 方向 |
 |---|---|
 | [SeedSigner](https://github.com/SeedSigner/seedsigner) | 开源、无状态的 DIY 签名器 |
-| [Krux](https://github.com/selfcustody/krux) | 面向 DIY 设备的开源签名方案 |
-| [Specter DIY](https://github.com/cryptoadvance/specter-diy) | DIY 硬件签名与多签实践 |
+| [Krux](https://github.com/selfcustody/krux) | 面向 DIY 设备的开源签名方案 - [九神二号设计的Krux界面](https://x.com/arh9992/status/2124795996320477678) |
+| [Specter DIY](https://github.com/cryptoadvance/specter-diy) | DIY 硬件签名与多签实践 - [九神二号设计的Specter DIY界面](https://x.com/arh9992/status/2124457352053338286)|
 | Bowser Wallet | 基于 ESP32 的低成本签名器探索 |
 | Goldfish | 基于 RP2350 等开发板的签名器探索 |
 | BlueWallet Offline | 离线 iPhone 二维码冷签名 |
