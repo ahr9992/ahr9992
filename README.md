@@ -75,7 +75,7 @@
 
 ---
 
-## 🔐 多重签名的优势
+## 🔐 比特币多重签名的优势
 
 以 **2-of-3** 为例：三把密钥中任意两把签名，才能动用资金。
 
@@ -95,7 +95,9 @@ flowchart LR
 
 ⚠️ 除了密钥备份，**钱包描述符（descriptor）也必须备份**。存入资金前，先用空钱包做一次完整的恢复演练。
 
-📋 [我的 2-of-3 多签冷存储操作清单](https://github.com/ahr9992/Bitcoin-Multisig-Cold-Storage-Checklist)
+📋 [我的 2-of-3 比特币多签冷存储操作清单](https://github.com/ahr9992/Bitcoin-Multisig-Cold-Storage-Checklist)
+
+<img src="https://raw.githubusercontent.com/ahr9992/Bitcoin-Multisig-Cold-Storage-Checklist/refs/heads/main/backup/%E5%A4%9A%E7%AD%BE%E5%86%B7%E5%AD%98%E5%82%A8%E6%B8%85%E5%8D%95%20900%C3%971273.png" alt="比特币多签名教程手册">
 
 ---
 ## 🟠 我的比特币观点
