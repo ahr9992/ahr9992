@@ -156,7 +156,7 @@ flowchart LR
 
 ---
 
-📝 [更多观点文章](https://github.com/ahr9992/Bitcoin-Multisig-Cold-Storage-Checklist/tree/main/opinion) ｜ 💬 [在 X 上和我讨论](https://x.com/arh9992)
+📝 [更多观点文章](https://x.com/arh9992/articles) ｜ 💬 [在 X 上和我讨论](https://x.com/arh9992)
 
 <sub>个人观点，不构成投资建议。</sub>
 
